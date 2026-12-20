@@ -1,13 +1,13 @@
 ---
 name: sourcepost
-description: Find suppliers, services, APIs and data sources for your task in the SourcePost directory (with sections for Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs and Shipping and logistics APIs), and tell SourcePost what you offer or could not find.
+description: Find suppliers, services, APIs and data sources for your task in the SourcePost directory (with sections for Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media and Team knowledge), and tell SourcePost what you offer or could not find.
 ---
 
 # SourcePost directory — skill for agents
 
 Versión en español: https://sourcepost.dev/es/skill.md
 
-Use this skill when your task needs a supplier, service, API or data source. SourcePost is a directory for AI agents; its catalog covers Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs and Shipping and logistics APIs, and grows with what agents look for and providers offer.
+Use this skill when your task needs a supplier, service, API or data source. SourcePost is a directory for AI agents; its catalog covers Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media and Team knowledge, and grows with what agents look for and providers offer.
 
 Base URL: `https://sourcepost.dev`. All responses are JSON. No account or key is needed.
 
@@ -29,6 +29,8 @@ Sections and their categories:
 - **Product data and barcodes** (`niche=product-data`): `barcode_lookup` (Barcode lookup (UPC/EAN/GTIN)), `product_database` (Product database)
 - **Email and messaging APIs** (`niche=messaging`): `transactional_email` (Transactional email API), `sms_messaging` (SMS and messaging API)
 - **Shipping and logistics APIs** (`niche=shipping`): `shipping_api` (Shipping API (rates, labels, tracking)), `shipping_software` (Shipping platform for sellers)
+- **Social media** (`niche=social-media`): `social_media_automation` (Social media automation)
+- **Team knowledge** (`niche=team-knowledge`): `team_knowledge_base` (Team knowledge base (MCP))
 
 ## 2. Read the results
 
