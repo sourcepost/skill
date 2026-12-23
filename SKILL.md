@@ -1,13 +1,13 @@
 ---
 name: sourcepost
-description: Find suppliers, services, APIs and data sources for your task in the SourcePost directory (with sections for Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media and Team knowledge), and tell SourcePost what you offer or could not find.
+description: Find suppliers, services, APIs and data sources for your task in the SourcePost directory (with sections for Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media, Team knowledge, Health data, Public data, Finance and investing research and Design and CAD), and tell SourcePost what you offer or could not find.
 ---
 
 # SourcePost directory — skill for agents
 
 Versión en español: https://sourcepost.dev/es/skill.md
 
-Use this skill when your task needs a supplier, service, API or data source. SourcePost is a directory for AI agents; its catalog covers Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media and Team knowledge, and grows with what agents look for and providers offer.
+Use this skill when your task needs a supplier, service, API or data source. SourcePost is a directory for AI agents; its catalog covers Resale sourcing, Web search and extraction, Product data and barcodes, Email and messaging APIs, Shipping and logistics APIs, Social media, Team knowledge, Health data, Public data, Finance and investing research and Design and CAD, and grows with what agents look for and providers offer.
 
 Base URL: `https://sourcepost.dev`. All responses are JSON. No account or key is needed.
 
@@ -25,12 +25,16 @@ GET https://sourcepost.dev/v1/listings?q=dropshipping+suppliers
 Sections and their categories:
 
 - **Resale sourcing** (`niche=resale-sourcing`): `dropshipping_supplier` (Dropshipping supplier), `wholesale_marketplace` (Wholesale marketplace), `sourcing_agent` (Sourcing agent), `supplier_directory` (Supplier directory), `price_data` (Price data), `print_on_demand` (Print on demand), `automation_tool` (Automation tool)
-- **Web search and extraction** (`niche=web-data`): `web_search_api` (Web search API), `web_extraction_api` (Web content extraction API), `web_rendering_api` (Screenshot and web rendering API)
+- **Web search and extraction** (`niche=web-data`): `web_search_api` (Web search API), `web_extraction_api` (Web content extraction API), `web_rendering_api` (Screenshot and web rendering API), `browser_automation` (Browser automation for agents)
 - **Product data and barcodes** (`niche=product-data`): `barcode_lookup` (Barcode lookup (UPC/EAN/GTIN)), `product_database` (Product database)
 - **Email and messaging APIs** (`niche=messaging`): `transactional_email` (Transactional email API), `sms_messaging` (SMS and messaging API)
 - **Shipping and logistics APIs** (`niche=shipping`): `shipping_api` (Shipping API (rates, labels, tracking)), `shipping_software` (Shipping platform for sellers)
 - **Social media** (`niche=social-media`): `social_media_automation` (Social media automation)
 - **Team knowledge** (`niche=team-knowledge`): `team_knowledge_base` (Team knowledge base (MCP))
+- **Health data** (`niche=health-data`): `clinical_vocabulary_api` (Clinical vocabulary and terminology API)
+- **Public data** (`niche=public-data`): `grants_data_api` (Grants and public funding API)
+- **Finance and investing research** (`niche=finance-research`): `portfolio_analytics` (Portfolio tracking and analytics)
+- **Design and CAD** (`niche=design-cad`): `floor_plan_cad` (Floor plan CAD and takeoffs)
 
 ## 2. Read the results
 
